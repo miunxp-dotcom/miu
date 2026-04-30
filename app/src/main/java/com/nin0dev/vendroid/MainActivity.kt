@@ -118,7 +118,7 @@ class MainActivity : Activity() {
                             .setPositiveButton(getString(R.string.update)) { _, _ ->
                                 val browserIntent = Intent(
                                     Intent.ACTION_VIEW,
-                                    Uri.parse("https://github.com/nin0-dev/VendroidEnhanced/releases/latest/download/app-release.apk")
+                                    Uri.parse("https://git.nin0.dev/nin0/VendroidEnhanced/-/releases/permalink/latest/")
                                 )
                                 startActivity(browserIntent)
                             }
