@@ -41,7 +41,7 @@
                 Object.assign(document.createElement("link"), {
                 rel: "stylesheet",
                 type: "text/css",
-                href: Vencord.Api.isEquicord ? "https://github.com/VendroidEnhanced/plugin/releases/download/equicord/browser.css" : "https://github.com/Vendicated/Vencord/releases/download/devbuild/browser.css"
+                href: Vencord.Api.isEquicord ? "https://vde-builds.nin0.dev/equicord/browser.css" : "https://vde-builds.nin0.dev/vencord/browser.css"
             }));
             document.documentElement.appendChild(
                 Object.assign(document.createElement("link"), {
